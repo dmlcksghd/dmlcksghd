@@ -33,23 +33,6 @@ IoT 플랫폼 회사에서 Java·Spring Boot로 기업 고객 API와 OAuth 인�
 uchong25@gmail.com
 
 <div align= "center">
-    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🏅 Stats </h2>
-    <div align= "center">
-        <a href="https://github.com/anuraghazra/github-readme-stats">
-            <img src="https://github-readme-stats.vercel.app/api?username=dmlcksghd&show_icons=true&theme=material-palenight&hide_border=true&bg_color=fbfbfb&icon_color=434547&text_color=434547&title_color=434547&count_private=true" width=56% />
-        </a>
-        <a href="https://github.com/anuraghazra/github-readme-stats">
-            <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dmlcksghd&layout=compact&bg_color=fbfbfb&title_color=434547&text_color=434547&hide_border=true&count_private=true" width=38% />
-        </a>
-    </div>
-    <div align="center">
-        <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-            <img src="https://github-readme-activity-graph.vercel.app/graph?username=dmlcksghd&theme=react-dark&bg_color=fbfbfb&hide_border=true&line=434547&color=434547" width=94% />
-        </a>
-    </div>
-</div>
-
-<div align= "center">
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🔥 Token Usage </h2>
     <div align= "center">
         <img src="https://api.tokenphage.com/badge/dmlcksghd?theme=claude&mode=light" alt="TokenPhage" />
