@@ -30,7 +30,7 @@ IoT 플랫폼 회사에서 Java·Spring Boot로 기업 고객 API와 OAuth 인�
 
 ## Contact
 
-uchong25@gmail.com
+<a href="mailto:uchong25@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="uchong25@gmail.com"></a>
 
 <div align= "center">
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🔥 Token Usage </h2>
