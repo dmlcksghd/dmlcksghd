@@ -35,7 +35,7 @@ uchong25@gmail.com
 <div align= "center">
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🔥 Token Usage </h2>
     <div align= "center">
-        <a href="https://github.com/TOKENPHAGE"><img src="https://api.tokenphage.com/badge/chanhoan?theme=beta-tester&mode=purple" alt="TokenPhage" /></a><br />
+        <a href="https://github.com/TOKENPHAGE"><img src="https://api.tokenphage.com/badge/dmlcksghd?theme=beta-tester&mode=purple" alt="TokenPhage" /></a><br />
         <img src="https://api.tokenphage.com/badge/dmlcksghd?theme=grass-claude&mode=dark" alt="TokenPhage" />
     </div>
 </div>
