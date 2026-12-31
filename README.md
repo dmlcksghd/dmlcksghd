@@ -35,6 +35,6 @@ uchong25@gmail.com
 <div align= "center">
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🔥 Token Usage </h2>
     <div align= "center">
-        <img src="https://api.tokenphage.com/badge/dmlcksghd?theme=claude&mode=light" alt="TokenPhage" />
+        <img src="https://api.tokenphage.com/badge/dmlcksghd?theme=grass-claude&mode=dark" alt="TokenPhage" />
     </div>
 </div>
